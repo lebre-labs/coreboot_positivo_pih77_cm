@@ -41,6 +41,7 @@ The port is currently undergoing testing and validation before being submitted f
 
 ### TODO
 
+- [ ] Intel Graphics driver with libgfxinit on Windows (currently broken)
 - [ ] Intel Management Engine (ME) interface
 - [ ] CMOS configuration and persistence
 - [ ] `data.vbt` — required for certain graphics drivers and configurations
