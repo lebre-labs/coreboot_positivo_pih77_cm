@@ -25,6 +25,8 @@ The jumper's behavior and exact pin configuration should be verified before atte
 
 ![flash_override](images/flash_override.jpeg)
 
+The Flash Override jumper is labeled `E50` on the motherboard.
+
 ## Current coreboot Status
 
 The port is currently undergoing testing and validation before being submitted for upstream review.
