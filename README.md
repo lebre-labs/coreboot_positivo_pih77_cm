@@ -43,6 +43,7 @@ The port is currently undergoing testing and validation before being submitted f
 
 ### TODO
 
+- [ ] iGPU with VGA Option ROM
 - [ ] Intel Graphics Driver on Windows with libgfxinit (currently won't install)
 - [ ] Intel Management Engine (ME) interface
 - [ ] CMOS configuration and persistence
